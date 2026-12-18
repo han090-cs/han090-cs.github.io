@@ -128,9 +128,10 @@ footer button:hover{background:#ea580c}
 <main class="wrap" id="top">
   <div class="hero">
     <div>
+      <img src="img/han.jpg" alt="Han Sis" width="96" height="96" style="border-radius:50%;object-fit:cover;border:3px solid var(--line);margin-bottom:20px">
       <p class="eyebrow">Portfolio</p>
-      <h1>I build tools that people <em>actually</em> use.</h1>
-      <p class="lede">Data science and machine learning, applied to working products — mostly Burmese-first websites designed for the phones people already have. Two flagships are live today: SafeGuard Myanmar for farmers, and HanComics, translated chapter by chapter.</p>
+      <h1>Hi, I'm Han Sis. I build things and analyse data.</h1>
+      <p class="lede">Most of my projects are Burmese-first websites, made to run well on cheap phones. SafeGuard Myanmar helps farmers check weather and crops. HanComics is a comic site I translate chapter by chapter. The rest is below.</p>
       <div class="btns">
         <a class="btn p" href="#projects">See projects</a>
         <a class="btn" href="https://github.com/han090-cs" target="_blank" rel="noopener">GitHub ↗</a>
@@ -154,7 +155,7 @@ footer button:hover{background:#ea580c}
   <section id="projects">
     <p class="eyebrow">Selected work</p>
     <h2>Projects</h2>
-    <p class="intro">Live sites first. Everything here is built and maintained by me.</p>
+    <p class="intro">Things I have built. The live ones are first.</p>
     <div class="grid">
       <article class="card"><span class="tag">FLAGSHIP</span>
         <h3>SafeGuard Myanmar</h3>
@@ -202,28 +203,32 @@ footer button:hover{background:#ea580c}
   <section id="analysis">
     <p class="eyebrow">Case studies</p>
     <h2>Data analysis</h2>
-    <p class="intro">Raw data in, checked answers out. Each study states its method and its limits plainly.</p>
+    <p class="intro">Four analyses I have done. Each one links to the full report on GitHub.</p>
     <div class="grid">
       <article class="card">
         <div class="num">+9.85 pts</div>
+        <img src="img/students.png" alt="Score improvement chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Students’ AI usage and academic performance</h3>
         <p>A Kaggle dataset of 100 students, 40 of whom use AI. Regression puts the AI users’ gain at about 9.85 points (95% CI 8.7 to 11.0, p &lt; 0.05); students who started below 60 gained the most. Observational data — association, not proof of cause.</p>
         <div class="links"><a href="https://www.kaggle.com/datasets/aminasalamt/students-ai-usage-and-academic-performance" target="_blank" rel="noopener">Dataset on Kaggle ↗</a> <a href="https://github.com/han090-cs/data-analysis-reports/tree/main/students-ai-usage" target="_blank" rel="noopener">Read the full report ↗</a></div>
       </article>
       <article class="card">
         <div class="num">5,000 records</div>
+        <img src="img/aijobs.png" alt="Salary by experience chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Global AI Jobs 2026 — EDA report</h3>
         <p>Group EDA with Ace of Data across 31 charts: experience drives pay ($74k entry to $348k executive, p &lt; 0.001), education level does not (p = 0.416), and Python appears in 80.2% of postings. Near-zero correlations flagged — the dataset may be synthetic.</p>
         <div class="links"><a href="https://github.com/han090-cs/data-analysis-reports/tree/main/global-ai-jobs-2026" target="_blank" rel="noopener">Read the full report ↗</a></div>
       </article>
       <article class="card">
         <div class="num">54,857 rows</div>
+        <img src="img/emotion.png" alt="Dataset size chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Myanmar Facebook comment emotion dataset</h3>
         <p>A dataset I collected and cleaned myself: Burmese Facebook comments with emotion labels, built for studying how people react to public events. Text only, no personal identifiers stored. Collection is paused; analysis continues.</p>
         <div class="links"><a href="https://github.com/han090-cs/data-analysis-reports/tree/main/myanmar-comment-emotion" target="_blank" rel="noopener">Read the full report ↗</a></div>
       </article>
       <article class="card">
         <div class="num">20,103 students</div>
+        <img src="img/yrbs.png" alt="Social media and mental health chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Adolescent social media, sleep &amp; mental health — CDC YRBS 2023 EDA</h3>
         <p>Complete EDA of the CDC Youth Risk Behavior Survey 2023 (grades 9–12, survey-weighted). Poor mental health rises from 15.5% among social-media non-users to 33.1% among hourly users — but sleep matters more: deprivation OR = 2.11 vs social media OR = 1.77, with a U-shaped sleep curve and a clear protective buffer at ≥8 hours.</p>
         <div class="links"><a href="https://github.com/han090-cs/data-analysis-reports/tree/main/cdc-yrbs-2023-eda" target="_blank" rel="noopener">Read the full report ↗</a></div>
@@ -285,7 +290,7 @@ footer button:hover{background:#ea580c}
       <button type="submit">Write the email</button>
     </form>
     <p class="msg" id="cmsg" role="status"></p>
-    <div class="fine"><span>© 2026 Han Sis</span><span>Built by hand · no trackers</span></div>
+    <div class="fine"><span>© 2026 Han Sis</span><span>No trackers on this page</span></div>
   </div>
 </footer>
 
