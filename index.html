@@ -14,11 +14,8 @@
   --paper:#faf6ef;--card:#fffdf8;--ink:#1c1917;--mut:#6f6a63;--acc:#c2410c;
   --line:#e7dfd3;--dark:#211d1a;--darkmut:#b8b0a4;--chip:#fdeeda;--shadow:0 1px 2px rgba(28,25,23,.05),0 12px 32px -18px rgba(28,25,23,.25);
 }
-[data-theme="dark"]{
-  --paper:#171412;--card:#201c19;--ink:#f3ede3;--mut:#a89f92;--acc:#fb923c;
-  --line:#35302a;--dark:#0f0d0c;--chip:#3a2a1c;--shadow:none;
-}
 *{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
 body::before{content:"";display:block;height:4px;background:var(--acc)}
@@ -34,8 +31,6 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper
 nav{margin-left:auto;display:flex;gap:26px}
 nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mut)}
 nav a:hover{color:var(--acc)}
-#tb{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-size:16px;line-height:1}
-#tb:hover{border-color:var(--acc);color:var(--acc)}
 /* hero */
 .hero{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;padding:84px 0 64px;align-items:start}
 .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:500;letter-spacing:3px;color:var(--acc);text-transform:uppercase}
@@ -122,7 +117,7 @@ footer button:hover{background:#ea580c}
   <nav>
     <a href="#projects">Projects</a><a href="#analysis">Analysis</a><a href="#about">About</a><a href="#research">Research</a>
   </nav>
-  <button id="tb" type="button" aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  
 </div></header>
 
 <main class="wrap" id="top">
@@ -295,10 +290,7 @@ footer button:hover{background:#ea580c}
 </footer>
 
 <script>
-(()=>{const root=document.documentElement,st={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const sv=st.get('hs_theme');if(sv==='dark'||sv==='light')root.dataset.theme=sv;
-document.querySelector('#tb').onclick=()=>{const cur=root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const n=cur==='dark'?'light':'dark';root.dataset.theme=n;st.set('hs_theme',n)};
-const mb=document.querySelector('#more');
+(()=>{const mb=document.querySelector('#more');
 mb.onclick=()=>{const o=mb.dataset.o!=='1';document.querySelectorAll('[data-more]').forEach(x=>x.hidden=!o);mb.dataset.o=o?'1':'0';mb.textContent=o?'Show fewer':'Show 3 more papers'};
 document.querySelector('#cf').onsubmit=e=>{e.preventDefault();const a=document.createElement('a');a.href='mailto:hansis0070@gmail.com?subject='+encodeURIComponent('Portfolio message from '+document.querySelector('#cn').value.trim())+'&body='+encodeURIComponent(document.querySelector('#cm').value.trim());a.click();document.querySelector('#cmsg').textContent='Opening your email app. If nothing opens, write to hansis0070@gmail.com.'};
 })();
