@@ -103,6 +103,19 @@ footer button{background:var(--acc);color:#fff;border:0;border-radius:999px;padd
 footer button:hover{background:#3d5045}
 .fine{margin-top:52px;padding-top:22px;border-top:1px solid #46605f;color:#8a8175;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .msg{color:var(--darkmut);font-size:14px;margin-top:12px;min-height:20px}
+
+/* faint chess pieces */
+body{overflow-x:hidden}
+.hero{position:relative}
+.hero::before{content:"\265E";position:absolute;right:-50px;top:-40px;font-size:360px;line-height:1;color:var(--acc);opacity:.06;pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+section{position:relative}
+section::before{content:"\265F";position:absolute;right:-24px;top:6px;font-size:230px;line-height:1;color:var(--acc);opacity:.045;pointer-events:none;z-index:0}
+section:nth-of-type(even)::before{content:"\265C";left:-34px;right:auto;color:#c9a27e;opacity:.08}
+section>*{position:relative;z-index:1}
+footer{position:relative;overflow:hidden}
+footer::before{content:"\265E";position:absolute;right:2%;bottom:-70px;font-size:300px;line-height:1;color:#c9a27e;opacity:.09;pointer-events:none}
+footer .wrap{position:relative;z-index:1}
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;gap:40px;padding:48px 0 48px}
   .hero-main{grid-template-columns:1fr;gap:28px}
