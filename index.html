@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#faf6ef;--card:#fffdf8;--ink:#1c1917;--mut:#6f6a63;--acc:#c2410c;
-  --line:#e7dfd3;--dark:#211d1a;--darkmut:#b8b0a4;--chip:#fdeeda;--shadow:0 1px 2px rgba(28,25,23,.05),0 12px 32px -18px rgba(28,25,23,.25);
+  --paper:#f6f4ef;--card:#fdfcf8;--ink:#2b2f2c;--mut:#5f6a63;--acc:#4f6358;
+  --line:#dde2d8;--dark:#354f52;--darkmut:#c3d2c8;--chip:#e9ede4;--shadow:0 1px 2px rgba(28,25,23,.05),0 12px 32px -18px rgba(28,25,23,.25);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
@@ -43,12 +43,12 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(44px,6vw,7
 .btn.p{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .btn.p:hover{background:var(--acc);border-color:var(--acc)}
 .live{background:var(--dark);color:#faf6ef;border-radius:20px;padding:36px 40px;box-shadow:var(--shadow)}
-.live .eyebrow{color:#f99d59}
-.live a{display:block;text-decoration:none;padding:18px 0;border-bottom:1px solid #3d3731}
+.live .eyebrow{color:#c9a27e}
+.live a{display:block;text-decoration:none;padding:18px 0;border-bottom:1px solid #46605f}
 .live a:last-child{border-bottom:0;padding-bottom:4px}
 .live a b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:24px;display:block}
 .live a span{font-size:14px;color:var(--darkmut)}
-.live a:hover b{color:#f99d59}
+.live a:hover b{color:#c9a27e}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:8px 0 72px}
 .stat b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:44px;display:block;line-height:1.1}
@@ -60,7 +60,7 @@ h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,4vw,4
 .intro{color:var(--mut);max-width:680px;margin-bottom:36px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow);transition:transform .18s,border-color .18s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:0 2px 4px rgba(28,25,23,.06),0 20px 40px -20px rgba(194,65,12,.35)}
+.card:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:0 2px 4px rgba(28,25,23,.06),0 20px 40px -20px rgba(79,99,88,.35)}
 .card{border-top:3px solid var(--line)}
 .card:hover{border-top-color:var(--acc)}
 .tag{align-self:flex-start;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;letter-spacing:1.5px;color:var(--acc);background:var(--chip);padding:5px 12px;border-radius:999px;margin-bottom:16px}
@@ -88,17 +88,17 @@ h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,4vw,4
 /* contact / footer */
 footer{background:var(--dark);color:#faf6ef;margin-top:88px;padding:72px 0 40px}
 footer h2{color:#faf6ef;max-width:640px}
-footer .mail{font-family:"IBM Plex Mono",monospace;font-size:17px;color:#f99d59;text-decoration:none}
+footer .mail{font-family:"IBM Plex Mono",monospace;font-size:17px;color:#c9a27e;text-decoration:none}
 footer .mail:hover{text-decoration:underline}
 footer .social{display:flex;gap:24px;margin:22px 0 8px;flex-wrap:wrap}
 footer .social a{color:var(--darkmut);text-decoration:none;font-size:15px}
-footer .social a:hover{color:#f99d59}
+footer .social a:hover{color:#c9a27e}
 footer form{display:grid;grid-template-columns:1fr 1fr auto;gap:14px;margin-top:36px;max-width:860px}
-footer input,footer textarea{background:#2b2622;border:1px solid #3d3731;border-radius:12px;color:#faf6ef;padding:13px 16px;font:400 15px Inter,sans-serif;width:100%}
+footer input,footer textarea{background:#2c4245;border:1px solid #46605f;border-radius:12px;color:#faf6ef;padding:13px 16px;font:400 15px Inter,sans-serif;width:100%}
 footer input::placeholder,footer textarea::placeholder{color:#8a8175}
 footer button{background:var(--acc);color:#fff;border:0;border-radius:999px;padding:13px 28px;font:600 15px Inter,sans-serif;cursor:pointer}
-footer button:hover{background:#ea580c}
-.fine{margin-top:52px;padding-top:22px;border-top:1px solid #3d3731;color:#8a8175;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer button:hover{background:#3d5045}
+.fine{margin-top:52px;padding-top:22px;border-top:1px solid #46605f;color:#8a8175;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .msg{color:var(--darkmut);font-size:14px;margin-top:12px;min-height:20px}
 @media(max-width:900px){
   .hero{grid-template-columns:1fr;gap:40px;padding:56px 0 48px}
@@ -202,28 +202,24 @@ footer button:hover{background:#ea580c}
     <div class="grid">
       <article class="card">
         <div class="num">+9.85 pts</div>
-        <img src="img/students.png" alt="Score improvement chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Students’ AI usage and academic performance</h3>
         <p>A Kaggle dataset of 100 students, 40 of whom use AI. Regression puts the AI users’ gain at about 9.85 points (95% CI 8.7 to 11.0, p &lt; 0.05); students who started below 60 gained the most. Observational data — association, not proof of cause.</p>
         <div class="links"><a href="https://www.kaggle.com/datasets/aminasalamt/students-ai-usage-and-academic-performance" target="_blank" rel="noopener">Dataset on Kaggle ↗</a> <a href="https://github.com/han090-cs/data-analysis-reports/tree/main/students-ai-usage" target="_blank" rel="noopener">Read the full report ↗</a></div>
       </article>
       <article class="card">
         <div class="num">5,000 records</div>
-        <img src="img/aijobs.png" alt="Salary by experience chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Global AI Jobs 2026 — EDA report</h3>
         <p>Group EDA with Ace of Data across 31 charts: experience drives pay ($74k entry to $348k executive, p &lt; 0.001), education level does not (p = 0.416), and Python appears in 80.2% of postings. Near-zero correlations flagged — the dataset may be synthetic.</p>
         <div class="links"><a href="https://github.com/han090-cs/data-analysis-reports/tree/main/global-ai-jobs-2026" target="_blank" rel="noopener">Read the full report ↗</a></div>
       </article>
       <article class="card">
         <div class="num">54,857 rows</div>
-        <img src="img/emotion.png" alt="Dataset size chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Myanmar Facebook comment emotion dataset</h3>
         <p>A dataset I collected and cleaned myself: Burmese Facebook comments with emotion labels, built for studying how people react to public events. Text only, no personal identifiers stored. Collection is paused; analysis continues.</p>
         <div class="links"><a href="https://github.com/han090-cs/data-analysis-reports/tree/main/myanmar-comment-emotion" target="_blank" rel="noopener">Read the full report ↗</a></div>
       </article>
       <article class="card">
         <div class="num">20,103 students</div>
-        <img src="img/yrbs.png" alt="Social media and mental health chart" loading="lazy" style="width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:16px">
         <h3>Adolescent social media, sleep &amp; mental health — CDC YRBS 2023 EDA</h3>
         <p>Complete EDA of the CDC Youth Risk Behavior Survey 2023 (grades 9–12, survey-weighted). Poor mental health rises from 15.5% among social-media non-users to 33.1% among hourly users — but sleep matters more: deprivation OR = 2.11 vs social media OR = 1.77, with a U-shaped sleep curve and a clear protective buffer at ≥8 hours.</p>
         <div class="links"><a href="https://github.com/han090-cs/data-analysis-reports/tree/main/cdc-yrbs-2023-eda" target="_blank" rel="noopener">Read the full report ↗</a></div>
